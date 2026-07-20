@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — WebStudios Club</title>
+<meta name="description" content="Custom-built websites for local service businesses. Zero upfront, $97/month. Live in 7 days.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="header">
+  <div class="container">
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html" class="nav__brand" aria-label="WebStudios Club — Home">
+        WebStudios <span class="nav__brand-dot" aria-hidden="true"></span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="services.html#faq">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn--accent nav__cta">Book a Call <span class="btn__arrow">→</span></a>
+      <button class="nav__burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<div class="drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <button class="drawer__close" aria-label="Close menu" id="drawer-close"><span></span><span></span></button>
+  <nav class="drawer__nav" aria-label="Mobile">
+    <a href="about.html" class="drawer__link">About</a>
+    <a href="services.html" class="drawer__link">Services</a>
+    <a href="portfolio.html" class="drawer__link">Portfolio</a>
+    <a href="services.html#faq" class="drawer__link">FAQ</a>
+    <a href="contact.html" class="drawer__link">Contact</a>
+  </nav>
+  <div class="drawer__footer">
+    <a href="contact.html" class="btn btn--accent drawer__cta">Book a Call <span class="btn__arrow">→</span></a>
+    <div class="drawer__meta"><div>PROJECTS SHIPPED: <strong>46</strong></div><div>LAUNCH TIME: <strong>7 DAYS</strong></div></div>
+  </div>
+</div><main id="main">
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero__grid">
+      <div>
+        <span class="eyebrow page-hero__eyebrow">Contact</span>
+        <h1 class="page-hero__title">Let's build your <span class="accent">next site.</span></h1>
+      </div>
+      <div>
+        <p class="page-hero__lede">Book a free 15-minute call. We'll discuss your business, your goals, and whether we're a good fit. No pressure, no pitch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <form class="contact-form" id="contact-form" action="#" method="POST">
+          <div class="contact-form__row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="John Davis" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="john@company.com" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="business">Business name</label>
+            <input type="text" id="business" name="business" placeholder="ProPlumb Co.">
+          </div>
+          <div class="field">
+            <label for="service">What do you need?</label>
+            <input type="text" id="service" name="service" placeholder="New website, redesign, SEO...">
+          </div>
+          <div class="field">
+            <label for="message">Tell us about your project</label>
+            <textarea id="message" name="message" placeholder="We're a plumbing company in Chicago looking to get more emergency calls..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--accent">Send Message <span class="btn__arrow">→</span></button>
+        </form>
+        <div class="contact-form__success" id="form-success" style="display:none;">
+          Thanks! We'll be in touch within 24 hours.
+        </div>
+      </div>
+
+      <div>
+        <div class="contact-info__item">
+          <div class="contact-info__label">Email</div>
+          <p class="contact-info__value"><a href="mailto:hello@webstudios.club">hello@webstudios.club</a></p>
+        </div>
+        <div class="contact-info__item">
+          <div class="contact-info__label">Phone</div>
+          <p class="contact-info__value"><a href="tel:+1234567890">(123) 456-7890</a></p>
+        </div>
+        <div class="contact-info__item">
+          <div class="contact-info__label">Response time</div>
+          <p class="contact-info__value">Within 24 hours</p>
+        </div>
+        <div class="contact-info__item">
+          <div class="contact-info__label">Availability</div>
+          <p class="contact-info__value">3 spots left this month</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-wrap" data-reveal>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387193.30591910525!2d-74.25986652089301!3d40.69714941680757!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__brand">WebStudios <span class="footer__brand-dot"></span></div>
+        <p class="footer__desc">Custom websites for local service businesses. Zero upfront. $97/month. Live in 7 days.</p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg></a>
+          <a href="#" class="footer__social" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53A4.48 4.48 0 0 0 12 8v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Web Design</a></li>
+          <li><a href="services.html">Copywriting</a></li>
+          <li><a href="services.html">SEO</a></li>
+          <li><a href="services.html">Hosting</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 WebStudios Club. All rights reserved.</span>
+      <span>Made with care for local businesses.</span>
+    </div>
+  </div>
+</footer>
+<script>
+// Drawer toggle
+const burger = document.querySelector('.nav__burger');
+const drawer = document.getElementById('drawer');
+const drawerOverlay = document.getElementById('drawer-overlay');
+const drawerClose = document.getElementById('drawer-close');
+
+function toggleDrawer() {
+  const isOpen = drawer.classList.contains('open');
+  drawer.classList.toggle('open');
+  drawerOverlay.classList.toggle('open');
+  burger.setAttribute('aria-expanded', !isOpen);
+  document.body.style.overflow = isOpen ? '' : 'hidden';
+}
+
+if (burger) burger.addEventListener('click', toggleDrawer);
+if (drawerOverlay) drawerOverlay.addEventListener('click', toggleDrawer);
+if (drawerClose) drawerClose.addEventListener('click', toggleDrawer);
+
+// Header scroll effect
+const header = document.querySelector('.header');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 50) header.classList.add('scrolled');
+  else header.classList.remove('scrolled');
+});
+
+// Reveal on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in');
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('[data-reveal]').forEach(el => observer.observe(el));
+</script>
+<script>
+// Form handling
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+  e.preventDefault();
+  this.style.display = 'none';
+  document.getElementById('form-success').style.display = 'block';
+});
+</script>
+</body>
+</html>
